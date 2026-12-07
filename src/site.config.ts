@@ -8,7 +8,7 @@ export const site = {
   /** Temporary contact address until Sweepo has its own. */
   email: "hi.fiqdev@gmail.com",
   /** Public URL of this site, for social previews and the sitemap. Change when the Vercel or custom domain is known. */
-  url: "https://sweepo.vercel.app",
+  url: "https://sweepo-website.vercel.app",
   /** Swap for the App Store link at launch, set `ctaKind` to "appstore", then run `npm run qr`. */
   ctaUrl: "https://testflight.apple.com/join/WwGQdaf5",
   ctaKind: "testflight" as "testflight" | "appstore",
