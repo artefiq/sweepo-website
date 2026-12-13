@@ -9,11 +9,15 @@ export const site = {
   email: "hi.fiqdev@gmail.com",
   /** Public URL of this site, for social previews and the sitemap. Change when the Vercel or custom domain is known. */
   url: "https://sweepo-website.vercel.app",
-  /** Swap for the App Store link at launch, set `ctaKind` to "appstore", then run `npm run qr`. */
-  ctaUrl: "https://testflight.apple.com/join/WwGQdaf5",
-  ctaKind: "testflight" as "testflight" | "appstore",
-  /** Shown on the privacy policy, in each language. */
-  privacyEffective: { en: "7 December 2026", id: "7 Desember 2026" },
+  /**
+   * The App Store listing. Replace APPLE_ID with the number from App Store Connect →
+   * App Information → Apple ID, then run `npm run qr`. Was the TestFlight link
+   * (https://testflight.apple.com/join/WwGQdaf5) until launch.
+   */
+  ctaUrl: "https://apps.apple.com/app/idAPPLE_ID",
+  ctaKind: "appstore" as "testflight" | "appstore",
+  /** Shown on the privacy policy, in each language. Set to launch day. */
+  privacyEffective: { en: "13 December 2026", id: "13 Desember 2026" },
   copyrightYear: 2026,
   appleEulaUrl: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
 };

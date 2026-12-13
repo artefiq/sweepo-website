@@ -44,7 +44,7 @@ export const en = {
     privacy: "Privacy Policy",
     terms: "Terms of Use (Apple EULA)",
     tagline: "Budgeting for lazy people.",
-    legal: "Apple, iPhone and TestFlight are trademarks of Apple Inc. Sweepo isn't affiliated with any bank.",
+    legal: "Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries. Sweepo isn't affiliated with any bank.",
   },
   phone: {
     title: "Sweepo",
@@ -83,7 +83,7 @@ export const en = {
   },
   home: {
     hero: {
-      eyebrow: "Free iPhone app · Now in beta",
+      eyebrow: "Free iPhone app · On the App Store",
       title: "Budgeting for lazy people.",
       body: "Already keep your money in bank pockets? Sweepo shows what's free to spend and what to move where. You never log a purchase. Just type what each pocket holds, about once a week.",
       phoneLabel:
@@ -195,7 +195,7 @@ export const en = {
     },
     final: {
       title: "Stop logging. Start sweeping.",
-      body: "Sweepo is free and in beta on TestFlight. Grab it, set your payday and salary, and do your first check in a couple of minutes.",
+      body: "Sweepo is free on the App Store. Grab it, set your payday and salary, and do your first check in a couple of minutes. Or explore the sample data first.",
     },
   },
   support: {
@@ -212,8 +212,8 @@ export const en = {
     faqTitle: "Common questions",
     contactTitle: "Still stuck?",
     contactBody: "Email {email}. Telling me your iPhone model, iOS version and Sweepo version (Settings → About) helps.",
-    betaTitle: "On the beta?",
-    betaBody: "Take a screenshot in Sweepo and tap Share Beta Feedback. It goes straight to me, with the details I need.",
+    feedbackTitle: "Ideas or bugs?",
+    feedbackBody: "Email me a screenshot and what you tapped. I read every message, and ideas shape the next update. A rating on the App Store helps too.",
     faqs: [
       {
         q: "What is Sweepo?",
@@ -256,8 +256,8 @@ export const en = {
         a: "Everything stays on your iPhone. There's no account and no sync yet, so deleting Sweepo deletes your pockets, budget and history with it.",
       },
       {
-        q: "How do I get the beta?",
-        a: "Open the TestFlight link on an iPhone with iOS 26, install Apple's TestFlight app, then tap Accept and Install. It's free.",
+        q: "Which devices does it run on?",
+        a: "iPhone with iOS 26 or later. There's no iPad, Mac or Apple Watch version yet. Sweepo is free, with no ads and no in-app purchases.",
       },
     ],
   },

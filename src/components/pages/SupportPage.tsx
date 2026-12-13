@@ -47,8 +47,8 @@ export function SupportPage({ lang }: { lang: Lang }) {
             </p>
           </div>
           <div className="soft rounded-[1.75rem] p-6">
-            <h2 className="text-xl font-bold">{t.betaTitle}</h2>
-            <p className="mt-2 leading-relaxed text-ink-soft">{t.betaBody}</p>
+            <h2 className="text-xl font-bold">{t.feedbackTitle}</h2>
+            <p className="mt-2 leading-relaxed text-ink-soft">{t.feedbackBody}</p>
           </div>
         </div>
 

@@ -9,7 +9,7 @@ export const privacyToc: Record<Lang, [string, string][]> = {
     ["bank", "Your bank"],
     ["ai", "Apple Intelligence tips"],
     ["notifications", "Reminders, widgets and Siri"],
-    ["testflight", "TestFlight beta"],
+    ["crash", "Crash reports and beta testing"],
     ["website", "This website"],
     ["sharing", "Sharing, selling and tracking"],
     ["children", "Children"],
@@ -24,7 +24,7 @@ export const privacyToc: Record<Lang, [string, string][]> = {
     ["bank", "Bankmu"],
     ["ai", "Tips dari Apple Intelligence"],
     ["notifications", "Pengingat, widget, dan Siri"],
-    ["testflight", "Beta TestFlight"],
+    ["crash", "Laporan crash dan uji beta"],
     ["website", "Situs ini"],
     ["sharing", "Berbagi, menjual, dan melacak"],
     ["children", "Anak-anak"],
@@ -55,7 +55,7 @@ function En() {
       <p>
         <strong>Nothing that reaches me.</strong> Sweepo has no accounts, no sign-in, no analytics or advertising SDKs, and no
         server of mine that it talks to. Everything works on your device. The only information I ever receive is what you
-        choose to send me, for example by email or TestFlight feedback (see below). On the App Store, Sweepo&apos;s privacy label
+        choose to send me, for example by email (see below). On the App Store, Sweepo&apos;s privacy label
         is “Data Not Collected”.
       </p>
 
@@ -96,11 +96,16 @@ function En() {
         these off in your iPhone&apos;s Settings.
       </p>
 
-      <h2 id="testflight">TestFlight beta</h2>
+      <h2 id="crash">Crash reports and beta testing</h2>
       <p>
-        If you test Sweepo through Apple&apos;s TestFlight, Apple may share some information with me under its own terms and
-        privacy policy: for example the email or name you were invited with, crash reports, basic device information, and any
-        feedback or screenshots you choose to send. I use this only to fix bugs and improve the app.
+        If you turn on <em>Share with App Developers</em> in your iPhone&apos;s Settings (Privacy &amp; Security → Analytics &amp;
+        Improvements), Apple may send me crash reports and basic diagnostics about Sweepo. They don&apos;t include your name,
+        your pockets or your balances, and I use them only to fix bugs. You can turn this off at any time.
+      </p>
+      <p>
+        Before launch, Sweepo was tested through Apple&apos;s TestFlight. For people who took part, Apple may have shared the
+        email or name they were invited with, crash reports, basic device information, and any feedback or screenshots they
+        chose to send. I used this only to fix bugs and improve the app.
       </p>
 
       <h2 id="website">This website</h2>
@@ -156,7 +161,7 @@ function Id() {
       <p>
         <strong>Tidak ada yang sampai ke aku.</strong> Sweepo tidak punya akun, tidak ada login, tidak memakai SDK analitik atau
         iklan, dan tidak terhubung ke server milikku. Semuanya berjalan di perangkatmu. Satu-satunya informasi yang kuterima
-        adalah yang kamu kirim sendiri, misalnya lewat email atau masukan TestFlight (lihat di bawah). Di App Store, label
+        adalah yang kamu kirim sendiri, misalnya lewat email (lihat di bawah). Di App Store, label
         privasi Sweepo adalah “Data Tidak Dikumpulkan”.
       </p>
 
@@ -198,12 +203,16 @@ function Id() {
         bisa kamu matikan di Pengaturan iPhone.
       </p>
 
-      <h2 id="testflight">Beta TestFlight</h2>
+      <h2 id="crash">Laporan crash dan uji beta</h2>
       <p>
-        Kalau kamu mencoba Sweepo lewat TestFlight dari Apple, Apple mungkin membagikan sebagian informasi kepadaku sesuai
-        ketentuan dan kebijakan privasinya sendiri: misalnya email atau nama yang dipakai untuk undangan, laporan crash,
-        informasi dasar perangkat, serta masukan atau tangkapan layar yang kamu pilih untuk dikirim. Aku memakainya hanya untuk
-        memperbaiki bug dan meningkatkan aplikasi.
+        Kalau kamu menyalakan <em>Bagikan dengan Pengembang App</em> di Pengaturan iPhone (Privasi &amp; Keamanan → Analitik
+        &amp; Peningkatan), Apple mungkin mengirimkan laporan crash dan diagnostik dasar tentang Sweepo kepadaku. Isinya tidak
+        mencakup namamu, kantongmu, atau saldomu, dan aku memakainya hanya untuk memperbaiki bug. Kamu bisa mematikannya kapan saja.
+      </p>
+      <p>
+        Sebelum rilis, Sweepo diuji lewat TestFlight dari Apple. Untuk yang ikut, Apple mungkin membagikan email atau nama yang
+        dipakai untuk undangan, laporan crash, informasi dasar perangkat, serta masukan atau tangkapan layar yang mereka pilih
+        untuk dikirim. Aku memakainya hanya untuk memperbaiki bug dan meningkatkan aplikasi.
       </p>
 
       <h2 id="website">Situs ini</h2>

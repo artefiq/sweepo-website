@@ -45,7 +45,7 @@ export const id: Dict = {
     privacy: "Kebijakan Privasi",
     terms: "Ketentuan Penggunaan (EULA Apple)",
     tagline: "Atur uang buat kaum mager.",
-    legal: "Apple, iPhone, dan TestFlight adalah merek dagang Apple Inc. Sweepo tidak berafiliasi dengan bank mana pun.",
+    legal: "Apple, logo Apple, iPhone, dan App Store adalah merek dagang Apple Inc. yang terdaftar di AS dan negara lain. Sweepo tidak berafiliasi dengan bank mana pun.",
   },
   phone: {
     title: "Sweepo",
@@ -84,7 +84,7 @@ export const id: Dict = {
   },
   home: {
     hero: {
-      eyebrow: "Aplikasi iPhone gratis · Lagi beta",
+      eyebrow: "Aplikasi iPhone gratis · Ada di App Store",
       title: "Atur uang buat kaum mager.",
       body: "Udah nyimpen uang di kantong-kantong bank? Sweepo kasih tahu uang yang bebas dipakai dan apa yang perlu dipindah ke mana. Nggak perlu nyatet jajan. Cukup ketik isi tiap kantong, kira-kira seminggu sekali.",
       phoneLabel:
@@ -196,7 +196,7 @@ export const id: Dict = {
     },
     final: {
       title: "Berhenti nyatet. Mulai nyapu.",
-      body: "Sweepo gratis dan lagi beta di TestFlight. Pasang, atur tanggal gajian dan gajimu, lalu cek pertamamu beres dalam beberapa menit.",
+      body: "Sweepo gratis di App Store. Pasang, atur tanggal gajian dan gajimu, lalu cek pertamamu beres dalam beberapa menit. Atau coba dulu pakai data contoh.",
     },
   },
   support: {
@@ -213,8 +213,8 @@ export const id: Dict = {
     faqTitle: "Pertanyaan umum",
     contactTitle: "Masih bingung?",
     contactBody: "Email ke {email}. Sertakan model iPhone, versi iOS, dan versi Sweepo (Pengaturan → Tentang) biar lebih cepat.",
-    betaTitle: "Ikut beta?",
-    betaBody: "Ambil tangkapan layar di Sweepo, lalu kirim masukan lewat TestFlight. Langsung sampai ke aku, lengkap dengan detail yang kubutuhkan.",
+    feedbackTitle: "Punya ide atau nemu bug?",
+    feedbackBody: "Kirim email berisi tangkapan layar dan apa yang kamu tap. Semua pesan kubaca, dan idemu ikut membentuk update berikutnya. Rating di App Store juga ngebantu banget.",
     faqs: [
       {
         q: "Sweepo itu apa?",
@@ -257,8 +257,8 @@ export const id: Dict = {
         a: "Semuanya tetap di iPhone-mu. Belum ada akun atau sinkronisasi, jadi menghapus Sweepo juga menghapus kantong, anggaran, dan riwayatmu.",
       },
       {
-        q: "Gimana cara ikut beta?",
-        a: "Buka tautan TestFlight di iPhone dengan iOS 26, pasang aplikasi TestFlight dari Apple, lalu tap Terima dan Pasang. Gratis.",
+        q: "Jalan di perangkat apa aja?",
+        a: "iPhone dengan iOS 26 atau lebih baru. Belum ada versi iPad, Mac, atau Apple Watch. Sweepo gratis, tanpa iklan dan tanpa pembelian dalam aplikasi.",
       },
     ],
   },
