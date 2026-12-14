@@ -18,6 +18,9 @@ export function pageMetadata(lang: Lang, path: string, page?: { title: string; d
       type: "website",
       siteName: "Sweepo",
       locale: t.locale,
+      // Pages that set their own openGraph lose the folder's hashed image, so they point at a
+      // fixed copy in public/brand (keep it in step with the opengraph-image.png files).
+      images: [{ url: `/brand/og-${lang}.png`, width: 1200, height: 630, alt: t.meta.ogTitle }],
     },
   };
 }

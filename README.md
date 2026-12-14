@@ -1,6 +1,6 @@
 # Sweepo website
 
-The marketing, support and privacy site for [Sweepo](https://testflight.apple.com/join/WwGQdaf5), the lazy budgeting app for iPhone. It's a static Next.js site, deployed on Vercel.
+The marketing, support and privacy site for [Sweepo](https://apps.apple.com/app/idAPPLE_ID), the lazy budgeting app for iPhone. It's a static Next.js site, deployed on Vercel.
 
 - English at `/`, `/support`, `/privacy`
 - Bahasa Indonesia at `/id`, `/id/support`, `/id/privacy`
@@ -32,9 +32,12 @@ All amounts on the site are made up.
 
 ## When Sweepo hits the App Store
 
-1. In `src/site.config.ts`, set `ctaUrl` to the App Store link and `ctaKind` to `"appstore"`.
-2. Run `npm run qr` to redraw the QR code (`public/brand/cta-qr.svg`).
-3. Set `url` to the real domain if it changed.
+Done on the `app-store-launch` branch: `ctaKind` is `"appstore"`, every download button is Apple's unmodified badge (`public/brand/app-store-badge.svg`), the beta wording, beta FAQ and TestFlight trademark line are gone, the privacy policy has "Crash reports and beta testing" in the past tense, and the support page has a devices FAQ. On launch day:
+
+1. In `src/site.config.ts`, replace `APPLE_ID` in `ctaUrl` with the app's Apple ID (App Store Connect → App Information).
+2. Optional: run `npm run qr` for an App Store QR (`public/brand/cta-qr.svg`) and show it again in `CtaWithQr` (`src/components/CtaButton.tsx`), which hides it in App Store mode.
+3. Set `privacyEffective` to launch day, and `url` to the real domain if it changed.
+4. Merge the branch.
 
 ## Deploy
 

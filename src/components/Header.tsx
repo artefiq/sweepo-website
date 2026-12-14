@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { ThemeToggle } from "./ThemeToggle";
+import { AppStoreBadge } from "./CtaButton";
 import { getDict, localePath, stripLang, type Lang } from "@/i18n";
 import { site } from "@/site.config";
 
@@ -16,6 +17,7 @@ function isActive(pathname: string, href: string) {
 
 function CtaPill({ lang }: { lang: Lang }) {
   const t = getDict(lang).cta;
+  if (site.ctaKind === "appstore") return <AppStoreBadge lang={lang} height={40} />;
   return (
     <a
       href={site.ctaUrl}
