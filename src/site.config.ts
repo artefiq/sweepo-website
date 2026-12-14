@@ -14,7 +14,7 @@ export const site = {
    * App Information → Apple ID, then run `npm run qr`. Was the TestFlight link
    * (https://testflight.apple.com/join/WwGQdaf5) until launch.
    */
-  ctaUrl: "https://apps.apple.com/app/idAPPLE_ID",
+  ctaUrl: "https://apps.apple.com/app/id6843541405",
   ctaKind: "appstore" as "testflight" | "appstore",
   /** Shown on the privacy policy, in each language. Set to launch day. */
   privacyEffective: { en: "13 December 2026", id: "13 Desember 2026" },
